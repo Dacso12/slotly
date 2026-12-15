@@ -1,11 +1,11 @@
-# SLT Project
+# Slotly
 
 React + Express monorepo powered by pnpm workspaces.
 
 ## Requirements
 
-- Node.js LTS
-- pnpm
+- Node.js 22.17.1
+- pnpm 12.29.0 (managed by Corepack)
 - Git
 
 ## Getting Started
@@ -13,27 +13,18 @@ React + Express monorepo powered by pnpm workspaces.
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd slt-project
+git clone https://github.com/Dacso12/slotly.git
+cd slotly
 ```
 
-### 2. Install pnpm
+### 2. Install dependencies
 
 ```bash
-npm install -g pnpm
-```
-
-### 3. Install dependencies
-
-```bash
+corepack enable
 pnpm install
 ```
 
-### 4. Configure environment variables
-
-Create the required `.env` files based on the provided environment examples.
-
-### 5. Start the applications
+### 3. Start the applications
 
 ```bash
 pnpm dev
@@ -51,5 +42,6 @@ Backend: http://localhost:3000
 | pnpm build        | Build applications         |
 | pnpm lint         | Run ESLint                 |
 | pnpm typecheck    | Run TypeScript checks      |
+| pnpm test         | Run tests                  |
 | pnpm format       | Format source files        |
 | pnpm format:check | Check formatting           |
