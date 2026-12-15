@@ -1,4 +1,5 @@
-# Slotly
+# Slotly Project
+
 
 React + Express monorepo powered by pnpm workspaces.
 
