@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "pnpm --parallel --filter @slt/web --filter @slt/api dev",
+    "dev": "pnpm --parallel --filter @slotly/web --filter @slotly/api dev",
     "build": "pnpm --recursive --if-present build",
     "lint": "eslint .",
     "typecheck": "pnpm --recursive --if-present typecheck",
